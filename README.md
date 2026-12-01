@@ -190,7 +190,8 @@ int main()
 
 
 ## Output:
-![Uploading Screenshot 2026-12-01 142923.png…]()
+<img width="737" height="383" alt="Screenshot 2026-12-01 142923" src="https://github.com/user-attachments/assets/d8c4094f-9bf0-415f-a423-1890f355af7d" />
+
 
 
 ## Result:
